@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "altcheck",
+  "version": "1.0.0",
+  "name": "AltCheck",
+  "description": "Staff helper that collects /alt and /stats results and lists accounts to review. Never bans.",
+  "environment": "client",
+  "entrypoints": { "client": ["me.bluex.altcheck.AltCheck"] },
+  "depends": { "fabricloader": ">=0.17.2", "fabric-api": "*", "minecraft": "1.21.11" }
+}
